@@ -1,0 +1,101 @@
+job_title,company,location,tech_keyword,posting_date
+Data Engineer,Shopify,UK,python,2026-03-17
+Data Analyst,Netflix,Remote,spark,2026-03-21
+Analytics Engineer,Netflix,Canada,dbt,2026-03-17
+Data Engineer,Meta,Remote,sql,2026-03-05
+Analytics Engineer,Google,USA,dbt,2026-03-03
+Data Engineer,Meta,UK,dbt,2026-03-19
+Data Analyst,Meta,Remote,dbt,2026-03-10
+Analytics Engineer,Shopify,USA,airflow,2026-03-16
+Data Analyst,Meta,UK,sql,2026-03-06
+Analytics Engineer,Shopify,Germany,dbt,2026-03-16
+Data Analyst,Meta,USA,sql,2026-02-28
+Data Analyst,Amazon,UK,python,2026-03-08
+Data Engineer,Google,Germany,spark,2026-03-19
+Machine Learning Engineer,Airbnb,UK,airflow,2026-03-02
+Data Analyst,Meta,Remote,spark,2026-03-15
+Machine Learning Engineer,Meta,Remote,dbt,2026-03-14
+Machine Learning Engineer,Shopify,UK,airflow,2026-02-26
+Data Engineer,Airbnb,Canada,dbt,2026-03-02
+Data Engineer,Amazon,Remote,dbt,2026-03-06
+Machine Learning Engineer,Meta,Canada,airflow,2026-03-05
+Machine Learning Engineer,Meta,UK,dbt,2026-03-02
+Analytics Engineer,Netflix,Canada,python,2026-03-03
+Data Analyst,Amazon,USA,dbt,2026-03-07
+Data Engineer,Meta,UK,python,2026-03-05
+Machine Learning Engineer,Shopify,Remote,sql,2026-03-19
+Data Engineer,Google,USA,dbt,2026-03-16
+Data Engineer,Netflix,Germany,airflow,2026-03-18
+Data Analyst,Airbnb,UK,airflow,2026-02-25
+Analytics Engineer,Airbnb,Germany,dbt,2026-03-11
+Machine Learning Engineer,Meta,USA,spark,2026-03-05
+Analytics Engineer,Shopify,USA,spark,2026-03-06
+Machine Learning Engineer,Google,Germany,python,2026-02-27
+Data Engineer,Google,USA,airflow,2026-03-19
+Data Analyst,Amazon,Germany,airflow,2026-03-06
+Data Analyst,Meta,Remote,sql,2026-03-10
+Data Engineer,Shopify,Remote,dbt,2026-03-17
+Analytics Engineer,Shopify,Canada,dbt,2026-03-12
+Data Analyst,Amazon,UK,python,2026-03-23
+Data Analyst,Amazon,UK,sql,2026-03-17
+Machine Learning Engineer,Netflix,Canada,sql,2026-03-24
+Analytics Engineer,Amazon,UK,sql,2026-03-25
+Machine Learning Engineer,Shopify,Remote,sql,2026-03-09
+Analytics Engineer,Airbnb,Remote,airflow,2026-03-19
+Data Analyst,Shopify,UK,airflow,2026-03-08
+Analytics Engineer,Google,UK,spark,2026-03-12
+Machine Learning Engineer,Google,USA,sql,2026-03-21
+Data Engineer,Amazon,Germany,spark,2026-03-14
+Data Engineer,Meta,UK,airflow,2026-03-10
+Analytics Engineer,Airbnb,Remote,sql,2026-03-04
+Data Engineer,Airbnb,Canada,python,2026-03-05
+Data Engineer,Meta,USA,python,2026-03-23
+Machine Learning Engineer,Amazon,Germany,sql,2026-02-24
+Machine Learning Engineer,Amazon,Remote,airflow,2026-03-07
+Machine Learning Engineer,Amazon,Germany,sql,2026-02-27
+Data Engineer,Amazon,UK,dbt,2026-02-28
+Data Analyst,Meta,Remote,python,2026-02-27
+Data Engineer,Google,Canada,sql,2026-03-14
+Data Engineer,Airbnb,USA,dbt,2026-03-18
+Data Engineer,Google,Canada,dbt,2026-03-08
+Data Analyst,Meta,Germany,sql,2026-03-17
+Machine Learning Engineer,Shopify,Germany,airflow,2026-03-22
+Data Analyst,Meta,Germany,python,2026-03-04
+Analytics Engineer,Meta,Germany,python,2026-03-20
+Data Engineer,Netflix,USA,airflow,2026-03-03
+Data Engineer,Shopify,UK,python,2026-03-14
+Analytics Engineer,Google,Canada,airflow,2026-03-09
+Data Engineer,Airbnb,Remote,sql,2026-02-28
+Analytics Engineer,Airbnb,Germany,sql,2026-03-14
+Analytics Engineer,Netflix,USA,python,2026-03-14
+Data Analyst,Netflix,USA,python,2026-03-15
+Data Analyst,Google,Germany,airflow,2026-02-23
+Data Engineer,Amazon,Remote,python,2026-03-18
+Machine Learning Engineer,Airbnb,Remote,airflow,2026-02-25
+Analytics Engineer,Shopify,UK,spark,2026-02-27
+Data Analyst,Netflix,Germany,dbt,2026-02-26
+Data Analyst,Google,Canada,dbt,2026-03-05
+Analytics Engineer,Netflix,Remote,airflow,2026-03-19
+Data Analyst,Amazon,Remote,sql,2026-03-23
+Analytics Engineer,Netflix,Remote,dbt,2026-03-07
+Analytics Engineer,Airbnb,UK,dbt,2026-03-08
+Data Engineer,Amazon,UK,sql,2026-03-21
+Machine Learning Engineer,Airbnb,UK,airflow,2026-03-09
+Machine Learning Engineer,Google,Canada,dbt,2026-03-21
+Data Engineer,Meta,Remote,python,2026-03-25
+Analytics Engineer,Airbnb,Germany,airflow,2026-03-09
+Data Analyst,Meta,UK,sql,2026-02-25
+Data Engineer,Shopify,Remote,python,2026-03-05
+Data Analyst,Meta,Canada,airflow,2026-03-09
+Analytics Engineer,Meta,USA,python,2026-02-27
+Data Analyst,Meta,Canada,python,2026-02-25
+Machine Learning Engineer,Netflix,USA,sql,2026-03-21
+Data Analyst,Netflix,USA,spark,2026-02-26
+Data Analyst,Netflix,Remote,dbt,2026-02-24
+Data Analyst,Airbnb,Germany,spark,2026-03-12
+Machine Learning Engineer,Shopify,Remote,spark,2026-03-12
+Data Analyst,Shopify,USA,sql,2026-02-26
+Data Engineer,Netflix,USA,airflow,2026-03-18
+Data Engineer,Google,USA,sql,2026-03-08
+Data Analyst,Shopify,Canada,dbt,2026-03-14
+Machine Learning Engineer,Shopify,UK,spark,2026-03-02

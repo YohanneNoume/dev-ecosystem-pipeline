@@ -1,0 +1,9 @@
+# @bruin
+name: fct_repo_activity
+type: athena.sql
+connection: athena.dev-ecosystem
+path: sql/fct_repo_activity.sql
+materialization:     # Add this too!
+  type: table
+  database: ecosystem_db
+  schema: public

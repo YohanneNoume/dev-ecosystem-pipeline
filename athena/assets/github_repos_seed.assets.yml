@@ -1,0 +1,8 @@
+# @bruin
+name: github_repos_seed
+type: seed
+connection: athena.dev-ecosystem
+parameters:
+  table: stg_github_repos
+  format: csv
+  location: s3://dev-ecosystem-lake/raw/github/

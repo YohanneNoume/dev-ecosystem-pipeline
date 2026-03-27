@@ -1,0 +1,11 @@
+name: athena-pipeline
+schedule: "0 1 * * *"
+
+connections:
+  athena:
+    - name: dev-ecosystem
+      region: ca-central-1
+      database: ecosystem_db
+      access_key_id: "{{ env.AWS_ACCESS_KEY_ID }}"
+      secret_access_key: "{{ env.AWS_SECRET_ACCESS_KEY }}"
+      query_results_path: "s3://dev-ecosystem-lake/athena-results/" 
